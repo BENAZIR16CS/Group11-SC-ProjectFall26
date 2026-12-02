@@ -1,0 +1,12 @@
+CREATE DATABASE IF NOT EXISTS sms_db;
+USE sms_db;
+
+CREATE TABLE IF NOT EXISTS users (
+    user_id INT AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(100) NOT NULL,
+    email VARCHAR(150) NOT NULL UNIQUE,
+    role VARCHAR(30) NOT NULL,
+    student_id VARCHAR(30) NULL UNIQUE,
+    password_salt VARCHAR(100) NOT NULL,
+    password_hash VARCHAR(255) NOT NULL
+);
