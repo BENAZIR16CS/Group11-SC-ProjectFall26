@@ -1,0 +1,6 @@
+Jameel|member1@example.com|Committee Member|-|/QEQkvssg1r6QqDeXIjdfg==|CMnitPG1v6Sa4CgVjUvsczPsXy1TExUqnn0DWhkS4s8=
+Benazir|benazirsoomro77@gmail.com|Student|2024-CS-101|qTzTL1LfSyDbVCJLdBwydw==|WmTUGorKX89l0cB/aVOjHlfYfxemsVKZgxoKvdoPTeE=
+Lily|lily88@gmail.com|Student|2024-CS-103|5aT9tQT4lW+Kjv0/5nHcpg==|9EYvfM0k/KHBN1TKyQGGmtcu4bv6LuD13H9btGziQ/c=
+Jamal|member2@example.com|Committee Member|-|g4sq0TkkRHXnW3F2aA3/0A==|r/xxi5ViOzxMFfN06yDOW41wqh1qr8tsieH08UyE0bI=
+Benazir|benazir@gmail.com|Student|2024-CS-104|ucdp04OVuFsFHdgHi+w8vQ==|CWKK5IK5WtfpNv177rxRNOc2icDwurWQ9E++zQlEdU0=
+Kamal|member3@example.com|Committee Member|-|Mn/CUuINyUBdDKVpd32aLQ==|hk0kHivhPk41JgRCLYL5aGzoIhXFj3VdwnrrzWeNO2U=
